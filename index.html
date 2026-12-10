@@ -1,130 +1,153 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" style="scroll-behavior: smooth">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Midoku - 6x6 Mini Sudoku Game</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Midoku – 6x6 Mini Sudoku | Quick brain puzzles</title>
+    <meta name="description"
+        content="Midoku is a 6x6 mini sudoku for quick 2-minute brain breaks. Daily puzzles with streaks, Zen mode, pencil notes, dark mode and offline play.">
+    <meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+    <meta name="apple-itunes-app" content="app-id=6752579615">
+    <meta property="og:title" content="Midoku – 6x6 Mini Sudoku">
+    <meta property="og:description" content="Quick 2-minute sudoku puzzles. Daily challenges, streaks and Zen mode.">
+    <meta property="og:image" content="assets/1.png">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="assets/icon.png">
+    <link rel="apple-touch-icon" href="assets/icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="antialiased">
+<body class="landing">
 
-    <nav class="fixed w-full z-50 top-0 apple-blur border-b border-gray-100">
-        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-2">
-                <div class="w-8 h-8 bg-black rounded-lg flex items-center justify-center">
-                    <span class="text-white font-bold text-xs underline decoration-2">M</span>
-                </div>
-                <span class="text-lg font-semibold tracking-tight">Midoku</span>
-            </div>
-            <a href="https://apps.apple.com/us/app/midoku-6x6-mini-sudoku-game/id6752579615"
-                class="bg-black text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-gray-800 transition-all">
-                Download
-            </a>
+    <header class="nav">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Midoku</a>
+            <nav class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#screens">Screens</a>
+                <a class="btn" href="https://apps.apple.com/app/id6752579615">Download</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <section class="pt-32 pb-20 px-6">
-        <div class="max-w-4xl mx-auto text-center">
-            <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 gradient-text leading-snug pb-2">
-                Quick Brain Puzzle Challenge
-            </h1>
-            <p class="text-xl md:text-2xl text-gray-500 mb-10 max-w-2xl mx-auto leading-relaxed">
-                Stay sharp and master 6x6 mini sudoku puzzles. Perfect for any age, experience a fast and simple brain
-                workout!
-            </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="https://apps.apple.com/us/app/midoku-6x6-mini-sudoku-game/id6752579615"
-                    class="transition-transform active:scale-95">
-                    <img src="https://camo.githubusercontent.com/30f50ff4d0d1beb40b71be1f37066725334122311814765ef6045728f96dcce3/68747470733a2f2f646576656c6f7065722e6170706c652e636f6d2f6173736574732f656c656d656e74732f6261646765732f646f776e6c6f61642d6f6e2d7468652d6170702d73746f72652e737667"
-                        alt="Download on App Store" class="h-14">
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-24 bg-gray-50 px-6">
-        <div class="max-w-6xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-                <div class="text-center p-4">
-                    <div
-                        class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-6 text-2xl">
-                        ⚡️
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <div>
+                    <span class="eyebrow">New daily puzzle every morning</span>
+                    <h1>Sudoku,<br>in <span>two minutes.</span></h1>
+                    <p class="lead">Midoku is classic sudoku on a 6×6 grid: easy to start, satisfying to finish and
+                        just the right size for a coffee break, a commute or a quiet moment.</p>
+                    <div class="store-row">
+                        <a class="store-badge" href="https://apps.apple.com/app/id6752579615">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="Download on the App Store" width="162" height="54">
+                        </a>
+                        <div class="store-meta"><span>Free</span><span>Works offline</span><span>No sign-up</span></div>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Quick & Fun</h3>
-                    <p class="text-gray-500 leading-relaxed">Enjoy a faster-paced 6x6 grid compared to classic 9x9
-                        sudoku,
-                        making it perfect for short mental breaks.</p>
                 </div>
-                <div class="text-center p-4">
-                    <div
-                        class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-6 text-2xl">
-                        🌟
-                    </div>
-                    <h3 class="text-xl font-bold mb-3">For Everyone</h3>
-                    <p class="text-gray-500 leading-relaxed">Designed for ages 4+ with a clean interface and
-                        simple aesthetics, ensuring an easy-to-use experience.</p>
-                </div>
-                <div class="text-center p-4">
-                    <div
-                        class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-6 text-2xl">
-                        🧠
-                    </div>
-                    <h3 class="text-xl font-bold mb-3">Brain Training</h3>
-                    <p class="text-gray-500 leading-relaxed">Improve your problem-solving skills and
-                        keep your mind active and sharp with regular puzzle exercises.</p>
+                <div class="hero-phones" aria-hidden="true">
+                    <div class="phone back"><img src="assets/5.png" alt=""></div>
+                    <div class="phone front"><img src="assets/1.png" alt=""></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="py-24 overflow-hidden px-6">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">Discover the App</h2>
-            <div class="flex overflow-x-auto space-x-6 pb-10 no-scrollbar snap-x snap-mandatory justify-start px-6">
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/1.jpeg" alt="App Screen 1"
-                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
+        <section id="features" class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Small grid. Big brain workout.</h2>
+                    <p>Everything you love about sudoku, trimmed down to the good part.</p>
                 </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/2.jpeg" alt="App Screen 2"
-                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
+
+                <div class="features">
+                    <article class="feature">
+                        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+                        <h3>Quick 6×6 puzzles</h3>
+                        <p>Fewer cells than classic 9×9, so a full game fits into a short break. Pick Easy, Medium or Hard.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg></div>
+                        <h3>Daily puzzle &amp; streaks</h3>
+                        <p>One shared puzzle a day. Keep your streak alive and catch up on missed days in the archive.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10z"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg></div>
+                        <h3>Zen mode</h3>
+                        <p>No timer, no pressure. Turn off the clock and just enjoy solving at your own pace.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg></div>
+                        <h3>Notes &amp; Fast mode</h3>
+                        <p>Pencil in candidates, let notes clear themselves, or lock a number and tap to place it fast.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div>
+                        <h3>Hints &amp; undo</h3>
+                        <p>Stuck? Get a gentle hint or step back a move. Conflicts are highlighted so you learn as you go.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v2M11 11v6M15 7v10M19 12v5"/></svg></div>
+                        <h3>Stats &amp; themes</h3>
+                        <p>Track best and average times per level, and switch between color palettes and dark mode.</p>
+                    </article>
                 </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/3.jpeg" alt="App Screen 3"
-                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
-                </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/4.jpeg" alt="App Screen 4"
-                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
+
+                <div class="strip">
+                    <div><strong>6×6</strong><span>grid, 36 cells</span></div>
+                    <div><strong>~2 min</strong><span>per puzzle</span></div>
+                    <div><strong>3</strong><span>difficulty levels</span></div>
+                    <div><strong>4+</strong><span>ages</span></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-
-
-    <footer class="py-16 bg-white border-t border-gray-100 px-6">
-        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-            <div class="text-center md:text-left">
-                <div class="flex items-center space-x-2 mb-4 justify-center md:justify-start">
-                    <div class="w-6 h-6 bg-black rounded flex items-center justify-center">
-                        <span class="text-white font-bold text-[8px] underline decoration-1">M</span>
-                    </div>
-                    <span class="font-bold">Midoku</span>
+        <section id="screens" class="section gallery-section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Take a look inside</h2>
+                    <p>Clean, calm and made for one-handed play.</p>
                 </div>
-                <p class="text-gray-400 text-sm">©2024 Ali Eren Sevinc</p>
             </div>
-            <div class="flex space-x-8 text-sm text-gray-500">
-                <a href="privacy-policy.html" class="hover:text-black transition-colors">Privacy Policy</a>
-                <a href="terms-and-conditions.html" class="hover:text-black transition-colors">Terms and Conditions</a>
-                <a href="mailto:sevinc.aeren@gmail.com" class="hover:text-black transition-colors">Contact</a>
+            <div class="gallery">
+                <figure><div class="phone"><img src="assets/1.png" alt="Game board with pencil notes" loading="lazy"></div><figcaption>Play<small>Notes, hints and undo</small></figcaption></figure>
+                <figure><div class="phone"><img src="assets/2.png" alt="Daily puzzle in a green theme" loading="lazy"></div><figcaption>Daily puzzle<small>A new one every day</small></figcaption></figure>
+                <figure><div class="phone"><img src="assets/3.png" alt="New game sheet with difficulty levels" loading="lazy"></div><figcaption>Pick your level<small>Easy, Medium or Hard</small></figcaption></figure>
+                <figure><div class="phone"><img src="assets/4.png" alt="Daily archive calendar" loading="lazy"></div><figcaption>Archive<small>Never miss a day</small></figcaption></figure>
+                <figure><div class="phone"><img src="assets/5.png" alt="Game in dark mode" loading="lazy"></div><figcaption>Dark mode<small>Easy on the eyes</small></figcaption></figure>
+                <figure><div class="phone"><img src="assets/6.png" alt="Statistics screen" loading="lazy"></div><figcaption>Statistics<small>Streaks and best times</small></figcaption></figure>
             </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="cta">
+                    <img class="app-icon" src="assets/icon.png" alt="Midoku app icon">
+                    <h2>Your daily puzzle is waiting.</h2>
+                    <p>Download Midoku for free on iPhone and iPad.</p>
+                    <a class="store-badge" href="https://apps.apple.com/app/id6752579615">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="Download on the App Store" width="162" height="54">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Midoku</a>
+            <nav>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                <a href="mailto:sevinc.aeren@gmail.com">Contact</a>
+            </nav>
+            <span>© 2026 Ali Eren Sevinc</span>
         </div>
     </footer>
 
