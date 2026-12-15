@@ -1,41 +1,32 @@
-# App Landing Page Template
+# Midoku - Mini Sudoku 6x6
 
-This project is a template for creating a fast, stylish landing page for your mobile applications. It is built using modern design principles and styled with Tailwind CSS.
+![Midoku](assets/icon.png)
 
-## 🚀 Features
+> **Classic sudoku on a 6x6 grid: easy to start, satisfying to finish and just the right size for a short break.**
 
-- **Responsive Design:** Fully compatible with mobile, tablet, and desktop devices.
-- **Fast & Lightweight:** Loads in seconds using Tailwind CSS via CDN.
-- **Ready-to-Use Pages:** Includes Home, Privacy Policy (`privacy-policy.html`), and Terms & Conditions (`terms-and-conditions.html`).
-- **Easy Customization:** Simply replace placeholders like `[APP_NAME]` and `[HERO_TITLE]` to get started immediately.
+[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6752579615)
 
-## 🛠️ Setup & Customization
+## Key Features
 
-Follow these steps to use the template:
+- **Quick 6x6 puzzles**: Fewer cells than classic 9x9, so a full game fits into a short break. Pick Easy, Medium or Hard.
+- **Daily puzzle & streaks**: One shared puzzle a day. Keep your streak alive and catch up on missed days in the archive.
+- **Zen mode**: No timer, no pressure. Turn off the clock and just enjoy solving at your own pace.
+- **Notes & Fast mode**: Pencil in candidates, let notes clear themselves, or lock a number and tap to place it fast.
+- **Hints & undo**: Get a gentle hint or step back a move. Conflicts are highlighted so you learn as you go.
+- **Stats & themes**: Track best and average times per level, and switch between color palettes and dark mode.
 
-1. **Download the Files:** Clone this repository or download it as a zip file.
-2. **Update Information:**
-   Open `index.html`, `privacy-policy.html`, and `terms-and-conditions.html` in a text editor (e.g., VS Code).
-   Replace the bracketed placeholders (`[PLACEHOLDER]`) with your app's specific information.
-   
-   *See `template_placeholders.md` for a full list of placeholders to update.*
+## Screenshots
 
-3. **Add Images:**
-   Add your app icon and screenshots to the project folder and update the `src="..."` attributes in the HTML files.
+<p align="center">
+  <img src="assets/screen-1.png" alt="Sudoku board in play with notes and hints" width="23%">
+  <img src="assets/screen-2.png" alt="Daily puzzle screen" width="23%">
+  <img src="assets/screen-3.png" alt="Difficulty selection" width="23%">
+  <img src="assets/screen-4.png" alt="Archive of past daily puzzles" width="23%">
+</p>
 
-## 🌐 Deploying with GitHub Pages
+## Legal & Support
 
-You can host this project for free using GitHub Pages. Regarding your question:
-
-> **Note:** GitHub Pages automatically serves **`index.html`** as the main entry point for your site. The `README.md` file is used only for displaying project information on the GitHub repository page and will not interfere with your live website. Your site will launch correctly using `index.html`.
-
-**Deployment Steps:**
-
-1. Push your project to GitHub.
-2. Go to the **Settings** tab of your repository.
-3. Select **Pages** from the left sidebar.
-4. Under **Build and deployment**, ensure **Source** is set to `Deploy from a branch`.
-5. For **Branch**, select `main` (or `master`) and keep the folder as `/ (root)`.
-6. Click **Save**.
-
-In a few minutes, GitHub will provide you with the live URL for your site (e.g., `https://username.github.io/project-name/`).
+- [Landing Page](index.html)
+- [Privacy Policy](privacy-policy.html)
+- [Terms & Conditions](terms-and-conditions.html)
+- **Contact**: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)
